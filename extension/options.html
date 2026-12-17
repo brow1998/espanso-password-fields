@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Password Fields for Espanso</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui; max-width: 36rem; margin: 3rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.5rem; }
+  code { overflow-wrap: anywhere; }
+  input, button { font: inherit; }
+</style>
+<h1>Import your Espanso triggers</h1>
+<p><label for="files">Choose your Espanso match files, such as <code>base.yml</code>.</label></p>
+<p><input id="files" type="file" accept=".yml,.yaml" multiple></p>
+<p>On macOS, press Cmd+Shift+G in the file dialog and paste:<br>
+  <code>~/Library/Application Support/espanso/match</code></p>
+<p>Each import replaces the previous one. Import again after you edit your Espanso files.</p>
+<p id="status" role="status"></p>
+<ul id="triggers"></ul>
+<p><button id="delete" hidden>Delete imported triggers</button></p>
+<script type="module" src="options.js"></script>
+</html>

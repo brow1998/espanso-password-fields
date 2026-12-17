@@ -2,12 +2,9 @@
   "manifest_version": 3,
   "name": "Password Fields for Espanso",
   "version": "1.0.0",
-  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxUwNW4lvGmGr3GH8rKjRvQNKWCSS7mkppdAkQKsrxKUclTdUlTek4gDXcdU/pCBTm0NarD69QKBCIk6150JHMOrDW8NU9NL+mU4OHKrVvuZ4R84115PyFIaMSB0FuUwzUQcVF0nHrr7e3zmRRClCQ6GAQQgAkXrlCmie0+IV5y4ZNocDX6HlYCCEtA5wKX/3Mt7LOumR3A8mOHBw5QedVzG6tNTxr8BgWCUWOL+j2Y92kDTiT+Ss5U8f/XDlFCp0PKZ5f9ntG+RdcX0DPN0m64wcyfBHGPqIFfkEiWakeCzsF4xfxl8YSm9VYx3qcvBS2gm+FvrtjZcV9eNp3intBwIDAQAB",
-  "permissions": [
-    "nativeMessaging"
-  ],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "background.js",
+    "type": "module"
   },
   "content_scripts": [
     {
@@ -23,9 +20,16 @@
       "all_frames": true
     }
   ],
-  "description": "Expands your Espanso triggers inside password fields on macOS. Unofficial. Requires a small local helper.",
+  "description": "Expands your Espanso triggers inside password fields, where macOS blocks Espanso. Unofficial.",
   "icons": {
     "128": "icon128.png"
   },
-  "homepage_url": "https://github.com/brow1998/espanso-password-fields"
+  "homepage_url": "https://github.com/brow1998/espanso-password-fields",
+  "action": {
+    "default_title": "Import Espanso triggers"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
 }

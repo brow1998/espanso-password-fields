@@ -10,7 +10,7 @@ const passwordField = (event) => {
   return el instanceof HTMLInputElement && el.type === "password" ? el : null;
 };
 
-// Reload the names on focus, so edits to the Espanso config apply without a page refresh.
+// Reload the names on focus, so a new import applies without a page refresh.
 addEventListener("focusin", (event) => {
   if (passwordField(event)) triggers = loadTriggers();
 }, true);
